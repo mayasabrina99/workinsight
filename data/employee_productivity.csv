@@ -1,0 +1,301 @@
+employee_id,employee_name,department,working_days,attendance_days,attendance_rate,working_hours,task_assigned,task_completed,task_completion_rate,target_achievement,quality_score,overtime_hours,late_days
+EMP0001,Citra Lestari,Marketing,23,23,100.0,8.6,23,22,95.65,99.5,100.0,2.38,0
+EMP0002,Indra Kusuma,Customer Service,23,20,86.96,8.25,22,19,86.36,77.08,86.02,7.1,2
+EMP0003,Andika Mahendra,Finance,23,21,91.3,7.85,34,34,100.0,102.13,96.53,6.02,2
+EMP0004,Yoga Lestari,Customer Service,20,19,95.0,6.46,19,15,78.95,80.2,84.52,9.23,0
+EMP0005,Amelia Halim,Operations,24,18,75.0,7.26,26,17,65.38,73.8,73.48,3.62,2
+EMP0006,Gita Permata,Operations,22,21,95.45,8.18,21,19,90.48,96.94,97.5,7.51,1
+EMP0007,Dimas Lestari,Information Technology,21,19,90.48,8.47,18,18,100.0,88.74,90.36,8.38,1
+EMP0008,Dimas Ramadhan,Information Technology,22,21,95.45,8.41,43,43,100.0,95.1,97.95,9.48,0
+EMP0009,Rizky Santoso,Information Technology,24,19,79.17,6.92,20,14,70.0,72.19,65.82,9.28,1
+EMP0010,Alya Halim,Information Technology,24,21,87.5,7.97,18,13,72.22,88.68,85.48,2.65,3
+EMP0011,Nadia Sari,Information Technology,24,22,91.67,8.36,44,34,77.27,84.15,84.8,14.59,2
+EMP0012,Aulia Firmansyah,Operations,22,22,100.0,6.89,23,21,91.3,106.19,91.23,0.92,0
+EMP0013,Daffa Ramadhan,Marketing,23,22,95.65,7.8,40,33,82.5,91.05,83.9,9.2,0
+EMP0014,Anisa Wijaya,Customer Service,21,20,95.24,7.95,18,17,94.44,95.46,91.2,3.49,1
+EMP0015,Citra Utami,Human Resources,23,19,82.61,7.63,22,19,86.36,89.5,79.18,2.07,0
+EMP0016,Rizky Ramadhan,Operations,23,19,82.61,6.78,21,15,71.43,81.6,70.41,6.26,1
+EMP0017,Dewi Wulandari,Human Resources,21,18,85.71,7.62,37,34,91.89,96.76,79.03,7.66,3
+EMP0018,Dimas Gunawan,Finance,21,17,80.95,7.62,35,24,68.57,62.63,73.45,6.2,0
+EMP0019,Farah Hartono,Operations,20,20,100.0,7.72,31,28,90.32,91.44,88.82,4.33,1
+EMP0020,Andika Sari,Information Technology,20,18,90.0,7.49,24,21,87.5,93.91,87.2,5.79,1
+EMP0021,Citra Setiawan,Information Technology,22,22,100.0,7.56,20,18,90.0,90.65,88.68,9.2,1
+EMP0022,Fajar Maulana,Human Resources,22,21,95.45,7.78,33,29,87.88,77.06,81.45,5.52,0
+EMP0023,Laras Maulana,Customer Service,20,20,100.0,8.04,24,23,95.83,94.08,91.19,5.62,1
+EMP0024,Alya Kusuma,Human Resources,22,21,95.45,7.63,34,32,94.12,99.52,99.96,6.17,0
+EMP0025,Nanda Pratama,Human Resources,23,22,95.65,7.57,37,37,100.0,96.39,95.49,3.45,0
+EMP0026,Bagas Adiwijaya,Operations,21,17,80.95,7.85,41,28,68.29,66.1,71.05,11.08,3
+EMP0027,Hana Hartono,Finance,21,18,85.71,6.74,31,30,96.77,80.95,86.24,21.99,2
+EMP0028,Yoga Mahendra,Customer Service,21,17,80.95,8.06,18,13,72.22,65.73,62.52,6.79,4
+EMP0029,Fajar Firmansyah,Human Resources,22,17,77.27,7.8,25,16,64.0,64.72,71.81,4.01,0
+EMP0030,Raka Gunawan,Operations,21,19,90.48,7.82,41,35,85.37,98.69,92.99,9.65,0
+EMP0031,Amelia Lestari,Human Resources,23,20,86.96,8.33,32,26,81.25,86.79,84.6,12.41,2
+EMP0032,Fajar Mahendra,Human Resources,21,19,90.48,6.73,35,32,91.43,102.32,94.31,4.08,2
+EMP0033,Nadia Lestari,Marketing,22,18,81.82,6.71,30,26,86.67,82.07,86.47,7.13,2
+EMP0034,Bima Halim,Information Technology,21,18,85.71,7.95,22,20,90.91,83.88,88.03,2.95,3
+EMP0035,Ardi Firmansyah,Finance,20,17,85.0,7.8,43,36,83.72,80.72,75.01,10.21,4
+EMP0036,Hana Adiwijaya,Operations,23,18,78.26,7.89,39,30,76.92,54.09,64.43,5.88,5
+EMP0037,Bima Anjani,Information Technology,21,18,85.71,7.55,45,35,77.78,61.73,72.95,8.96,2
+EMP0038,Gita Lestari,Customer Service,21,20,95.24,8.17,41,38,92.68,74.14,80.78,2.01,1
+EMP0039,Intan Nugraha,Human Resources,23,17,73.91,8.31,26,19,73.08,56.5,77.9,8.22,3
+EMP0040,Aulia Nugraha,Operations,24,22,91.67,8.07,25,23,92.0,77.83,82.58,2.64,2
+EMP0041,Farah Utami,Human Resources,23,20,86.96,7.66,24,18,75.0,92.95,75.29,2.81,2
+EMP0042,Farah Wijaya,Information Technology,24,23,95.83,6.64,43,41,95.35,96.73,88.29,8.1,1
+EMP0043,Aulia Utami,Information Technology,24,22,91.67,8.22,33,27,81.82,92.74,71.63,8.4,1
+EMP0044,Rani Hartono,Marketing,22,20,90.91,8.47,30,26,86.67,87.47,82.95,12.32,1
+EMP0045,Alya Firmansyah,Operations,23,22,95.65,8.15,45,42,93.33,101.7,93.15,3.17,1
+EMP0046,Fajar Pratama,Customer Service,21,21,100.0,7.32,34,32,94.12,91.59,92.09,2.01,1
+EMP0047,Anisa Saputra,Information Technology,22,19,86.36,8.17,43,41,95.35,88.14,88.85,1.72,2
+EMP0048,Rizky Nugraha,Information Technology,22,20,90.91,8.27,45,38,84.44,89.37,89.39,5.55,0
+EMP0049,Yoga Santoso,Customer Service,24,24,100.0,8.66,20,18,90.0,81.54,83.23,7.72,1
+EMP0050,Andika Gunawan,Marketing,24,19,79.17,7.32,28,20,71.43,73.36,62.39,3.93,1
+EMP0051,Ardi Adiwijaya,Customer Service,22,18,81.82,7.68,38,28,73.68,73.4,74.78,6.36,0
+EMP0052,Farah Pratama,Human Resources,23,18,78.26,8.21,40,29,72.5,66.7,74.5,2.17,0
+EMP0053,Yoga Purnama,Finance,21,21,100.0,7.83,22,22,100.0,90.26,95.39,5.41,1
+EMP0054,Bima Permata,Customer Service,24,21,87.5,7.19,26,24,92.31,77.9,88.42,3.62,3
+EMP0055,Intan Mahendra,Marketing,22,19,86.36,8.03,33,31,93.94,85.52,78.76,7.94,2
+EMP0056,Bima Ramadhan,Finance,22,21,95.45,8.12,40,39,97.5,98.96,100.0,2.34,0
+EMP0057,Ardi Permata,Finance,23,21,91.3,7.85,21,19,90.48,80.24,79.68,5.49,0
+EMP0058,Laras Firmansyah,Operations,23,20,86.96,7.92,34,27,79.41,85.16,87.37,0.75,2
+EMP0059,Maya Utami,Operations,20,16,80.0,7.66,26,19,73.08,73.42,64.41,5.39,0
+EMP0060,Fajar Permata,Customer Service,21,17,80.95,8.61,24,18,75.0,73.71,67.81,2.63,4
+EMP0061,Putri Anjani,Finance,20,18,90.0,7.3,32,29,90.62,94.31,90.82,4.64,3
+EMP0062,Ardi Hartono,Marketing,23,20,86.96,7.48,29,25,86.21,92.66,82.83,8.24,3
+EMP0063,Dimas Maulana,Marketing,20,18,90.0,7.81,35,32,91.43,78.99,87.78,4.21,1
+EMP0064,Andika Firmansyah,Operations,21,20,95.24,8.28,26,26,100.0,107.1,95.07,7.35,0
+EMP0065,Intan Gunawan,Information Technology,22,20,90.91,6.98,41,38,92.68,81.81,83.53,3.73,0
+EMP0066,Maya Anjani,Customer Service,23,19,82.61,7.08,20,17,85.0,91.27,90.14,10.49,3
+EMP0067,Anisa Darmawan,Operations,22,19,86.36,6.68,42,35,83.33,85.41,82.94,16.57,0
+EMP0068,Ardi Maulana,Customer Service,24,19,79.17,7.82,18,16,88.89,82.53,75.99,5.39,5
+EMP0069,Dewi Santoso,Customer Service,24,17,70.83,7.18,38,22,57.89,59.15,68.39,4.94,1
+EMP0070,Rizky Wijaya,Marketing,20,19,95.0,7.59,27,24,88.89,83.97,86.48,1.25,0
+EMP0071,Amelia Anjani,Information Technology,24,20,83.33,8.16,28,15,53.57,60.64,73.78,2.75,1
+EMP0072,Rani Lestari,Customer Service,23,20,86.96,7.45,18,14,77.78,90.8,76.95,2.68,3
+EMP0073,Salsa Setiawan,Finance,23,21,91.3,7.93,37,36,97.3,106.1,90.74,6.36,1
+EMP0074,Laras Lestari,Information Technology,20,13,65.0,7.64,22,16,72.73,65.22,69.38,8.1,3
+EMP0075,Bagas Wijaya,Finance,23,17,73.91,8.17,36,24,66.67,71.81,70.36,6.56,4
+EMP0076,Andika Setiawan,Marketing,23,23,100.0,8.06,38,31,81.58,80.65,77.81,2.01,1
+EMP0077,Raka Santoso,Human Resources,22,20,90.91,7.42,41,38,92.68,81.23,81.17,14.91,1
+EMP0078,Nadia Wulandari,Information Technology,20,17,85.0,7.71,37,31,83.78,89.65,80.72,2.08,2
+EMP0079,Salsa Ramadhan,Human Resources,22,20,90.91,8.37,26,25,96.15,84.77,87.47,4.97,0
+EMP0080,Daffa Gunawan,Human Resources,24,22,91.67,8.02,38,36,94.74,107.44,97.64,4.17,0
+EMP0081,Nanda Utami,Human Resources,23,20,86.96,7.03,41,36,87.8,82.11,83.34,2.65,2
+EMP0082,Rizky Halim,Marketing,20,18,90.0,8.16,26,24,92.31,91.0,82.24,10.25,0
+EMP0083,Anisa Anjani,Information Technology,24,23,95.83,7.2,21,20,95.24,97.58,94.63,3.16,0
+EMP0084,Yoga Wijaya,Information Technology,24,19,79.17,8.58,42,28,66.67,74.77,68.33,2.81,0
+EMP0085,Andika Purnama,Information Technology,20,16,80.0,8.36,22,16,72.73,67.32,66.84,11.74,4
+EMP0086,Laras Wijaya,Finance,24,19,79.17,7.96,34,24,70.59,69.7,67.77,4.99,0
+EMP0087,Andika Utami,Operations,22,19,86.36,7.89,24,19,79.17,84.31,81.14,0.3,0
+EMP0088,Salsa Wulandari,Information Technology,22,20,90.91,7.69,21,18,85.71,79.98,78.76,1.79,1
+EMP0089,Intan Lestari,Marketing,22,19,86.36,8.17,39,27,69.23,73.97,72.73,6.42,0
+EMP0090,Amelia Mahendra,Operations,23,20,86.96,7.6,22,20,90.91,88.9,87.28,7.95,1
+EMP0091,Nanda Nugraha,Operations,24,18,75.0,7.93,36,26,72.22,73.56,64.86,2.7,2
+EMP0092,Anisa Gunawan,Marketing,23,22,95.65,8.28,37,31,83.78,94.22,84.11,4.57,0
+EMP0093,Dimas Santoso,Marketing,24,21,87.5,7.49,19,16,84.21,93.7,83.01,9.3,3
+EMP0094,Kevin Pratama,Human Resources,24,23,95.83,7.46,22,19,86.36,82.75,85.54,4.5,1
+EMP0095,Intan Anjani,Marketing,20,17,85.0,7.14,40,36,90.0,87.24,83.94,3.66,1
+EMP0096,Dewi Hartono,Finance,21,20,95.24,7.21,32,26,81.25,81.26,77.46,1.98,1
+EMP0097,Farah Adiwijaya,Marketing,23,21,91.3,6.79,21,17,80.95,85.14,78.32,10.04,2
+EMP0098,Kevin Anjani,Customer Service,22,17,77.27,8.2,45,35,77.78,66.4,72.13,0.05,3
+EMP0099,Maya Wijaya,Operations,20,17,85.0,8.79,25,17,68.0,79.72,76.63,17.54,2
+EMP0100,Nadia Permata,Finance,20,19,95.0,8.58,18,16,88.89,99.18,84.04,0.62,2
+EMP0101,Indra Maulana,Information Technology,22,21,95.45,6.91,43,42,97.67,95.69,95.56,5.39,0
+EMP0102,Daffa Mahendra,Customer Service,23,20,86.96,8.2,18,16,88.89,92.16,89.35,6.56,1
+EMP0103,Daffa Halim,Customer Service,20,18,90.0,8.58,33,26,78.79,71.98,83.31,6.98,2
+EMP0104,Fajar Hartono,Operations,20,18,90.0,7.55,45,44,97.78,84.92,96.48,21.36,3
+EMP0105,Indra Utami,Operations,20,20,100.0,7.86,34,34,100.0,101.78,90.84,1.11,1
+EMP0106,Alya Utami,Finance,22,19,86.36,6.7,34,30,88.24,85.36,83.46,11.58,0
+EMP0107,Amelia Wijaya,Customer Service,20,19,95.0,7.95,28,25,89.29,86.5,76.71,3.76,1
+EMP0108,Citra Firmansyah,Marketing,22,17,77.27,7.22,21,17,80.95,77.04,73.45,10.16,4
+EMP0109,Kevin Hartono,Operations,22,16,72.73,7.91,34,25,73.53,69.86,76.24,2.8,1
+EMP0110,Bima Santoso,Finance,22,20,90.91,6.94,43,41,95.35,109.02,89.57,4.17,2
+EMP0111,Bagas Permata,Information Technology,23,20,86.96,8.1,20,17,85.0,89.95,81.95,2.44,3
+EMP0112,Farah Saputra,Finance,22,17,77.27,8.36,42,32,76.19,71.02,65.76,3.73,5
+EMP0113,Alya Sari,Marketing,23,20,86.96,7.37,29,27,93.1,82.37,77.66,3.54,0
+EMP0114,Aditya Rahmawati,Human Resources,23,20,86.96,7.17,33,31,93.94,82.63,83.22,5.39,2
+EMP0115,Farah Halim,Customer Service,24,19,79.17,6.61,22,17,77.27,57.22,68.72,6.49,3
+EMP0116,Raka Anjani,Finance,23,22,95.65,7.65,35,33,94.29,98.55,95.7,6.57,1
+EMP0117,Putri Kusuma,Information Technology,22,20,90.91,7.48,23,22,95.65,102.07,96.04,5.57,2
+EMP0118,Bima Kusuma,Marketing,22,20,90.91,6.95,25,22,88.0,75.55,85.44,6.99,1
+EMP0119,Bima Gunawan,Customer Service,21,19,90.48,8.05,38,33,86.84,81.03,85.07,7.19,1
+EMP0120,Indra Hartono,Operations,22,20,90.91,7.55,19,16,84.21,78.06,91.1,4.29,2
+EMP0121,Hana Darmawan,Information Technology,20,18,90.0,7.21,30,27,90.0,79.21,79.2,12.4,3
+EMP0122,Alya Mahendra,Operations,24,22,91.67,7.49,34,29,85.29,85.32,83.75,5.38,2
+EMP0123,Raka Maulana,Operations,24,21,87.5,8.39,21,14,66.67,57.49,77.1,7.77,1
+EMP0124,Indra Halim,Customer Service,20,18,90.0,8.13,26,22,84.62,88.69,89.69,14.0,3
+EMP0125,Maya Purnama,Customer Service,23,18,78.26,7.73,27,20,74.07,74.52,65.6,10.62,0
+EMP0126,Kevin Darmawan,Marketing,20,17,85.0,8.14,36,31,86.11,83.49,82.59,1.15,2
+EMP0127,Fajar Rahmawati,Finance,23,20,86.96,7.16,45,39,86.67,70.12,90.11,5.2,2
+EMP0128,Aditya Setiawan,Customer Service,20,15,75.0,7.82,41,31,75.61,64.02,74.29,5.69,0
+EMP0129,Rani Purnama,Human Resources,22,16,72.73,7.88,23,16,69.57,77.4,72.88,9.58,3
+EMP0130,Aulia Gunawan,Operations,23,20,86.96,7.54,18,16,88.89,68.33,83.02,9.63,2
+EMP0131,Nadia Saputra,Marketing,23,18,78.26,8.04,19,14,73.68,67.91,70.27,4.59,3
+EMP0132,Indra Firmansyah,Information Technology,22,21,95.45,7.37,34,31,91.18,89.92,95.3,4.59,0
+EMP0133,Salsa Lestari,Finance,24,21,87.5,8.08,22,21,95.45,89.83,82.86,2.25,1
+EMP0134,Dimas Nugraha,Human Resources,23,21,91.3,8.1,24,20,83.33,80.95,83.81,2.96,0
+EMP0135,Dimas Wulandari,Marketing,21,19,90.48,6.2,41,32,78.05,87.42,84.35,9.07,1
+EMP0136,Alya Pratama,Customer Service,23,18,78.26,8.45,42,28,66.67,73.39,68.95,8.34,1
+EMP0137,Andika Anjani,Information Technology,23,22,95.65,6.12,41,37,90.24,108.02,96.39,6.19,1
+EMP0138,Aditya Firmansyah,Customer Service,21,19,90.48,7.46,25,22,88.0,83.78,97.11,0.44,2
+EMP0139,Bima Hartono,Finance,23,22,95.65,8.36,35,33,94.29,99.26,86.0,6.79,1
+EMP0140,Anisa Lestari,Finance,24,17,70.83,7.63,35,25,71.43,61.09,73.46,14.81,1
+EMP0141,Aditya Pratama,Marketing,24,21,87.5,6.99,23,20,86.96,92.14,80.58,2.18,3
+EMP0142,Amelia Pratama,Operations,23,21,91.3,7.2,33,29,87.88,80.44,86.6,7.57,0
+EMP0143,Citra Hartono,Customer Service,23,21,91.3,8.36,32,31,96.88,93.64,94.21,14.08,0
+EMP0144,Bima Sari,Marketing,21,19,90.48,6.74,29,26,89.66,84.87,87.43,3.89,0
+EMP0145,Yoga Maulana,Information Technology,23,19,82.61,8.42,39,35,89.74,75.62,89.29,9.3,1
+EMP0146,Maya Firmansyah,Operations,21,20,95.24,7.77,36,27,75.0,86.37,84.87,4.41,1
+EMP0147,Raka Halim,Operations,22,21,95.45,7.14,32,27,84.38,90.8,89.09,14.99,0
+EMP0148,Dewi Nugraha,Customer Service,21,18,85.71,7.48,38,29,76.32,86.76,73.45,0.27,2
+EMP0149,Aditya Santoso,Marketing,21,19,90.48,7.24,39,34,87.18,75.47,91.16,2.94,1
+EMP0150,Nanda Lestari,Information Technology,20,14,70.0,8.28,33,24,72.73,69.26,73.69,4.98,0
+EMP0151,Aulia Anjani,Customer Service,24,22,91.67,8.2,25,25,100.0,101.45,98.85,9.31,1
+EMP0152,Intan Wijaya,Finance,20,19,95.0,6.85,39,39,100.0,85.73,88.51,3.47,0
+EMP0153,Aditya Sari,Operations,20,15,75.0,7.58,38,28,73.68,63.55,68.26,3.18,3
+EMP0154,Fajar Halim,Information Technology,24,22,91.67,7.33,45,38,84.44,90.26,84.66,8.6,1
+EMP0155,Indra Setiawan,Human Resources,22,19,86.36,8.51,22,16,72.73,71.62,71.92,5.15,2
+EMP0156,Fajar Wijaya,Finance,22,19,86.36,7.06,29,24,82.76,87.47,85.27,8.81,1
+EMP0157,Farah Mahendra,Operations,23,20,86.96,8.68,43,37,86.05,96.16,88.88,6.71,3
+EMP0158,Putri Lestari,Finance,21,19,90.48,7.78,32,29,90.62,87.81,76.06,1.83,1
+EMP0159,Indra Mahendra,Customer Service,20,19,95.0,7.16,44,37,84.09,88.95,88.38,4.61,0
+EMP0160,Gita Utami,Information Technology,23,21,91.3,7.43,18,18,100.0,110.0,94.04,8.15,1
+EMP0161,Salsa Utami,Operations,20,16,80.0,7.36,18,14,77.78,68.72,71.08,10.49,0
+EMP0162,Fajar Saputra,Finance,22,22,100.0,7.1,40,36,90.0,92.21,87.38,2.94,1
+EMP0163,Rizky Adiwijaya,Finance,24,17,70.83,7.85,28,22,78.57,72.57,74.26,8.08,5
+EMP0164,Gita Rahmawati,Human Resources,24,17,70.83,7.12,32,24,75.0,72.63,61.14,1.01,2
+EMP0165,Citra Gunawan,Finance,21,18,85.71,6.6,29,25,86.21,81.84,86.92,4.0,2
+EMP0166,Citra Permata,Information Technology,23,20,86.96,7.59,29,24,82.76,78.81,77.29,3.41,2
+EMP0167,Kevin Mahendra,Finance,23,23,100.0,6.81,44,40,90.91,110.0,94.24,14.85,1
+EMP0168,Bima Darmawan,Customer Service,22,22,100.0,7.39,20,19,95.0,98.96,93.46,1.32,0
+EMP0169,Raka Firmansyah,Finance,20,16,80.0,7.3,39,35,89.74,80.61,89.26,13.13,5
+EMP0170,Dewi Setiawan,Operations,21,21,100.0,7.32,42,38,90.48,102.5,93.2,3.13,1
+EMP0171,Hana Purnama,Operations,23,20,86.96,8.9,36,32,88.89,84.35,80.88,0.34,3
+EMP0172,Bagas Ramadhan,Information Technology,24,23,95.83,7.83,29,23,79.31,83.48,81.72,4.26,1
+EMP0173,Nanda Kusuma,Human Resources,20,17,85.0,7.93,22,19,86.36,88.37,89.73,3.73,4
+EMP0174,Salsa Saputra,Marketing,23,22,95.65,6.82,37,36,97.3,89.25,96.41,11.52,1
+EMP0175,Hana Setiawan,Finance,24,19,79.17,7.44,31,26,83.87,72.12,70.26,3.29,0
+EMP0176,Aditya Permata,Information Technology,24,19,79.17,7.92,22,14,63.64,81.48,70.94,16.96,2
+EMP0177,Indra Permata,Marketing,22,20,90.91,7.24,28,26,92.86,87.8,76.95,10.8,0
+EMP0178,Fajar Wulandari,Marketing,20,18,90.0,8.3,44,43,97.73,94.74,95.75,5.77,0
+EMP0179,Rani Pratama,Finance,21,21,100.0,7.14,25,25,100.0,93.96,86.08,2.27,1
+EMP0180,Rani Saputra,Marketing,24,20,83.33,7.64,22,19,86.36,82.54,87.38,6.56,4
+EMP0181,Indra Gunawan,Information Technology,24,24,100.0,7.48,37,36,97.3,95.48,94.58,4.82,1
+EMP0182,Rizky Mahendra,Operations,23,21,91.3,7.89,23,22,95.65,94.73,100.0,8.06,2
+EMP0183,Rizky Pratama,Finance,20,18,90.0,7.45,43,40,93.02,90.5,79.05,9.01,0
+EMP0184,Dimas Pratama,Information Technology,20,17,85.0,7.65,42,35,83.33,74.6,83.54,24.94,1
+EMP0185,Dimas Setiawan,Marketing,22,20,90.91,7.67,45,45,100.0,102.17,100.0,3.66,2
+EMP0186,Bagas Saputra,Finance,22,20,90.91,7.4,43,36,83.72,82.72,89.36,9.48,1
+EMP0187,Farah Nugraha,Marketing,20,18,90.0,8.07,24,21,87.5,87.26,80.87,3.84,2
+EMP0188,Rizky Purnama,Customer Service,23,17,73.91,7.93,23,15,65.22,63.24,73.01,2.59,3
+EMP0189,Aulia Setiawan,Marketing,22,21,95.45,7.75,27,24,88.89,92.97,84.01,5.71,0
+EMP0190,Daffa Nugraha,Information Technology,20,17,85.0,7.56,31,29,93.55,92.47,85.27,3.21,4
+EMP0191,Yoga Utami,Finance,20,19,95.0,8.24,42,40,95.24,102.76,90.86,0.69,2
+EMP0192,Dewi Utami,Customer Service,22,17,77.27,7.67,38,27,71.05,60.91,71.6,1.54,4
+EMP0193,Rizky Kusuma,Marketing,23,17,73.91,7.63,36,24,66.67,74.97,64.81,1.78,2
+EMP0194,Raka Mahendra,Finance,24,24,100.0,7.86,42,40,95.24,99.43,94.61,2.73,1
+EMP0195,Raka Rahmawati,Human Resources,22,17,77.27,8.73,36,23,63.89,60.37,74.03,12.87,5
+EMP0196,Farah Santoso,Customer Service,21,16,76.19,7.06,28,19,67.86,69.85,70.98,5.4,3
+EMP0197,Hana Anjani,Operations,24,23,95.83,8.22,29,25,86.21,87.19,76.73,3.74,0
+EMP0198,Salsa Wijaya,Information Technology,22,20,90.91,6.76,32,32,100.0,100.34,98.45,8.13,0
+EMP0199,Nanda Wijaya,Operations,21,14,66.67,7.92,20,17,85.0,71.06,73.64,5.49,4
+EMP0200,Putri Setiawan,Customer Service,22,21,95.45,8.67,38,32,84.21,86.75,80.73,6.26,0
+EMP0201,Bagas Mahendra,Finance,20,20,100.0,8.07,36,36,100.0,105.84,92.74,4.26,1
+EMP0202,Daffa Setiawan,Information Technology,21,20,95.24,7.89,38,37,97.37,104.36,87.25,2.46,0
+EMP0203,Dimas Darmawan,Information Technology,22,18,81.82,7.49,32,27,84.38,67.8,79.39,5.19,0
+EMP0204,Alya Ramadhan,Marketing,24,18,75.0,7.82,39,29,74.36,68.1,69.58,4.87,5
+EMP0205,Dimas Permata,Operations,23,18,78.26,7.66,44,32,72.73,69.01,77.53,9.66,2
+EMP0206,Kevin Nugraha,Marketing,23,18,78.26,7.37,33,24,72.73,59.49,69.12,5.32,2
+EMP0207,Kevin Maulana,Customer Service,22,16,72.73,7.64,30,21,70.0,70.57,74.88,2.93,3
+EMP0208,Laras Ramadhan,Finance,20,18,90.0,7.91,20,16,80.0,92.49,81.58,2.76,1
+EMP0209,Gita Sari,Operations,21,17,80.95,7.38,39,25,64.1,63.48,73.12,20.67,3
+EMP0210,Putri Adiwijaya,Information Technology,24,20,83.33,7.36,43,38,88.37,87.02,83.36,0.44,1
+EMP0211,Alya Santoso,Operations,20,18,90.0,7.05,37,31,83.78,79.51,87.93,12.21,3
+EMP0212,Bagas Rahmawati,Information Technology,24,23,95.83,8.01,42,35,83.33,80.97,81.59,6.43,0
+EMP0213,Anisa Adiwijaya,Customer Service,23,18,78.26,8.1,42,30,71.43,78.86,64.92,7.6,2
+EMP0214,Fajar Adiwijaya,Human Resources,21,20,95.24,7.93,40,40,100.0,93.74,87.78,10.1,1
+EMP0215,Bagas Nugraha,Marketing,23,20,86.96,8.33,32,28,87.5,87.77,81.61,6.96,3
+EMP0216,Alya Permata,Information Technology,24,22,91.67,7.85,20,17,85.0,73.77,78.38,4.16,0
+EMP0217,Bagas Gunawan,Customer Service,20,14,70.0,8.02,18,14,77.78,81.17,73.85,15.95,4
+EMP0218,Kevin Wulandari,Finance,20,16,80.0,7.97,23,18,78.26,73.62,69.9,9.4,0
+EMP0219,Yoga Hartono,Operations,23,22,95.65,7.75,30,30,100.0,95.91,100.0,3.26,0
+EMP0220,Fajar Purnama,Operations,24,23,95.83,7.51,38,35,92.11,88.45,76.18,13.74,1
+EMP0221,Farah Setiawan,Marketing,20,18,90.0,9.02,30,28,93.33,76.54,84.92,0.93,2
+EMP0222,Maya Sari,Customer Service,23,22,95.65,7.55,18,16,88.89,92.1,78.92,16.6,0
+EMP0223,Bagas Setiawan,Information Technology,20,17,85.0,7.43,23,20,86.96,83.06,81.78,7.91,3
+EMP0224,Hana Rahmawati,Marketing,23,23,100.0,8.04,45,45,100.0,95.78,94.64,0.82,0
+EMP0225,Aulia Sari,Information Technology,23,21,91.3,7.94,45,40,88.89,82.05,73.54,8.68,0
+EMP0226,Citra Nugraha,Information Technology,20,19,95.0,7.03,28,25,89.29,93.52,95.07,3.94,1
+EMP0227,Maya Adiwijaya,Human Resources,23,18,78.26,8.42,40,30,75.0,74.17,80.56,3.39,1
+EMP0228,Maya Mahendra,Finance,24,23,95.83,7.75,38,30,78.95,86.54,81.96,7.9,1
+EMP0229,Aulia Ramadhan,Finance,24,21,87.5,7.19,44,36,81.82,88.91,85.17,5.96,1
+EMP0230,Anisa Santoso,Marketing,20,14,70.0,8.45,42,33,78.57,69.95,76.61,10.92,2
+EMP0231,Nadia Nugraha,Customer Service,21,16,76.19,8.14,35,27,77.14,73.08,71.26,1.05,3
+EMP0232,Gita Halim,Customer Service,21,18,85.71,7.1,29,27,93.1,82.49,81.39,8.39,3
+EMP0233,Amelia Ramadhan,Human Resources,22,21,95.45,8.78,35,33,94.29,110.0,83.76,7.2,0
+EMP0234,Yoga Wulandari,Marketing,20,18,90.0,8.16,26,21,80.77,75.59,86.88,9.29,3
+EMP0235,Gita Darmawan,Information Technology,24,22,91.67,7.79,27,26,96.3,104.57,93.49,3.56,1
+EMP0236,Intan Rahmawati,Information Technology,23,21,91.3,8.67,35,34,97.14,105.21,89.44,18.79,1
+EMP0237,Intan Utami,Information Technology,24,22,91.67,7.89,33,29,87.88,79.89,84.57,7.68,2
+EMP0238,Anisa Setiawan,Customer Service,20,19,95.0,7.78,34,34,100.0,110.0,91.37,4.9,1
+EMP0239,Laras Sari,Finance,20,14,70.0,7.44,28,20,71.43,75.97,69.62,0.52,1
+EMP0240,Raka Wijaya,Customer Service,24,19,79.17,8.12,29,21,72.41,75.83,74.73,3.91,4
+EMP0241,Raka Adiwijaya,Marketing,21,21,100.0,8.06,18,16,88.89,97.17,87.98,9.61,0
+EMP0242,Andika Lestari,Marketing,23,22,95.65,7.81,34,33,97.06,95.7,98.71,14.16,0
+EMP0243,Rani Permata,Finance,24,17,70.83,7.37,34,24,70.59,68.74,65.71,5.53,6
+EMP0244,Hana Lestari,Finance,20,18,90.0,7.87,44,36,81.82,87.34,81.02,15.74,1
+EMP0245,Rizky Rahmawati,Finance,20,18,90.0,7.76,32,27,84.38,93.41,92.65,2.31,2
+EMP0246,Rizky Maulana,Operations,20,20,100.0,7.07,31,29,93.55,98.09,99.07,7.36,1
+EMP0247,Farah Rahmawati,Human Resources,20,18,90.0,6.99,19,16,84.21,79.53,84.44,7.52,0
+EMP0248,Farah Firmansyah,Marketing,20,18,90.0,8.11,23,22,95.65,89.95,79.77,8.44,1
+EMP0249,Indra Pratama,Human Resources,24,21,87.5,6.37,27,23,85.19,90.53,81.62,6.13,2
+EMP0250,Dimas Utami,Marketing,23,21,91.3,7.91,28,24,85.71,88.93,84.33,7.07,0
+EMP0251,Hana Halim,Information Technology,24,22,91.67,7.54,28,21,75.0,89.47,84.17,2.26,1
+EMP0252,Intan Setiawan,Finance,24,24,100.0,8.52,29,27,93.1,95.37,93.59,13.25,0
+EMP0253,Intan Firmansyah,Operations,24,21,87.5,7.53,39,33,84.62,79.43,83.86,10.42,3
+EMP0254,Fajar Sari,Marketing,21,16,76.19,8.16,21,14,66.67,64.79,71.04,6.86,0
+EMP0255,Aulia Purnama,Marketing,21,16,76.19,7.58,27,21,77.78,60.19,65.51,10.59,5
+EMP0256,Nanda Hartono,Operations,24,22,91.67,7.86,22,19,86.36,86.42,81.68,13.54,1
+EMP0257,Amelia Darmawan,Finance,21,21,100.0,8.21,26,26,100.0,96.5,98.12,8.35,1
+EMP0258,Yoga Sari,Customer Service,20,15,75.0,7.55,37,27,72.97,67.36,65.84,20.15,3
+EMP0259,Citra Sari,Information Technology,23,18,78.26,8.35,19,14,73.68,52.27,71.15,8.85,1
+EMP0260,Kevin Utami,Finance,24,22,91.67,7.25,27,23,85.19,77.52,80.31,2.61,2
+EMP0261,Rizky Setiawan,Human Resources,24,18,75.0,7.96,18,13,72.22,76.73,72.5,6.61,1
+EMP0262,Citra Halim,Finance,24,24,100.0,8.31,44,44,100.0,93.01,92.25,10.88,0
+EMP0263,Salsa Rahmawati,Human Resources,20,16,80.0,8.16,38,28,73.68,87.16,90.65,13.55,4
+EMP0264,Intan Pratama,Human Resources,23,17,73.91,8.85,24,15,62.5,61.66,74.28,6.22,4
+EMP0265,Rani Maulana,Human Resources,24,23,95.83,7.38,23,21,91.3,105.63,88.1,2.42,1
+EMP0266,Farah Sari,Marketing,23,16,69.57,7.04,20,14,70.0,69.14,75.02,4.56,3
+EMP0267,Rani Santoso,Information Technology,24,20,83.33,7.25,31,28,90.32,86.74,80.51,1.51,0
+EMP0268,Indra Nugraha,Human Resources,24,18,75.0,8.16,39,29,74.36,83.95,69.4,9.51,0
+EMP0269,Andika Adiwijaya,Customer Service,22,17,77.27,8.07,34,24,70.59,79.1,73.41,3.87,2
+EMP0270,Nanda Rahmawati,Information Technology,20,16,80.0,7.86,42,32,76.19,68.16,69.79,2.99,1
+EMP0271,Nanda Saputra,Finance,22,17,77.27,7.18,27,21,77.78,66.44,76.02,10.17,5
+EMP0272,Ardi Kusuma,Finance,21,16,76.19,8.22,25,18,72.0,68.05,68.51,15.53,0
+EMP0273,Citra Maulana,Human Resources,20,16,80.0,7.13,31,24,77.42,73.06,69.21,2.98,5
+EMP0274,Laras Gunawan,Customer Service,20,19,95.0,8.44,23,20,86.96,84.37,81.05,6.26,0
+EMP0275,Kevin Permata,Human Resources,23,20,86.96,9.37,45,37,82.22,82.63,81.45,4.72,0
+EMP0276,Hana Wulandari,Finance,22,19,86.36,8.0,23,21,91.3,93.8,88.95,13.97,1
+EMP0277,Salsa Anjani,Operations,22,20,90.91,8.12,31,27,87.1,84.31,86.83,5.16,0
+EMP0278,Amelia Purnama,Operations,23,20,86.96,7.53,32,28,87.5,98.8,91.69,2.21,1
+EMP0279,Bima Nugraha,Customer Service,22,22,100.0,6.8,19,19,100.0,97.54,100.0,5.36,0
+EMP0280,Indra Ramadhan,Information Technology,23,22,95.65,7.47,31,26,83.87,107.71,89.36,12.04,1
+EMP0281,Bagas Halim,Information Technology,20,16,80.0,7.2,30,19,63.33,72.14,72.32,4.5,3
+EMP0282,Salsa Halim,Human Resources,24,18,75.0,7.0,25,17,68.0,75.78,66.71,3.26,0
+EMP0283,Aulia Wijaya,Human Resources,22,17,77.27,8.75,21,15,71.43,65.65,68.5,4.98,0
+EMP0284,Raka Lestari,Marketing,20,15,75.0,7.95,19,13,68.42,64.88,69.16,2.28,1
+EMP0285,Citra Rahmawati,Human Resources,24,20,83.33,8.01,18,14,77.78,87.76,79.24,4.71,0
+EMP0286,Citra Purnama,Customer Service,23,19,82.61,7.63,31,25,80.65,90.93,79.27,3.48,0
+EMP0287,Kevin Rahmawati,Human Resources,20,16,80.0,7.7,20,14,70.0,70.24,71.35,22.58,1
+EMP0288,Hana Sari,Finance,20,18,90.0,8.33,44,43,97.73,77.28,78.52,0.71,2
+EMP0289,Putri Purnama,Human Resources,20,17,85.0,7.78,24,23,95.83,76.84,87.79,2.59,1
+EMP0290,Raka Pratama,Finance,21,16,76.19,8.09,36,25,69.44,61.44,67.87,3.26,1
+EMP0291,Anisa Hartono,Customer Service,20,20,100.0,7.69,36,34,94.44,86.39,100.0,2.29,0
+EMP0292,Indra Wulandari,Operations,23,16,69.57,7.61,31,21,67.74,70.66,69.97,7.42,4
+EMP0293,Citra Wijaya,Customer Service,22,20,90.91,7.03,42,36,85.71,103.75,94.32,2.93,0
+EMP0294,Maya Gunawan,Marketing,24,18,75.0,6.71,21,15,71.43,69.92,66.17,1.34,1
+EMP0295,Farah Purnama,Marketing,23,23,100.0,7.66,24,22,91.67,83.44,100.0,5.84,0
+EMP0296,Putri Darmawan,Information Technology,23,23,100.0,7.83,25,24,96.0,95.86,99.04,4.29,0
+EMP0297,Dimas Sari,Operations,22,22,100.0,7.09,21,18,85.71,96.02,95.34,3.06,0
+EMP0298,Dewi Permata,Customer Service,20,18,90.0,7.78,26,24,92.31,109.58,87.94,13.74,3
+EMP0299,Dewi Pratama,Finance,20,19,95.0,7.83,26,25,96.15,88.26,94.95,7.6,1
+EMP0300,Gita Pratama,Finance,23,21,91.3,6.61,39,34,87.18,82.66,78.95,6.99,0

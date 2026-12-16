@@ -1,0 +1,19 @@
+.venv/
+.pip-cache/
+.pip-temp/
+*.whl
+.qa/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.streamlit/secrets.toml
+models/*.joblib
+.DS_Store
+.idea/
+.vscode/
+
+
+# Local-only files
+*.pdf

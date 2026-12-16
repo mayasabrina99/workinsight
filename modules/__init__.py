@@ -1,0 +1,2 @@
+"""Modul inti aplikasi WorkInsight."""
+
